@@ -1,9 +1,7 @@
-Welcome to the video-surveillance wiki!
-
-Ce projet utilise les caméras de la marque REOLINK. Elles sont trop bavardes avec le domaine "reolink.com"
+Ce projet utilise les caméras de la marque REOLINK. Cependant, elles sont trop bavardes avec le domaine "reolink.com"
 
 - Bloquer toutes les remontées d'informations vers les serveurs du fabricant
-- Héberger soi-même l'enregistrement des caméras de surveillance
+- Héberger soi-même l'enregistrement des caméras de surveillance (sur onduleur 😉)
 - Gérer en autonomie les notifications sur smartphone
 
 ```mermaid
